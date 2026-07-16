@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+server/data/*.sqlite*
+.env
+.env.*
+!.env.example
+.DS_Store
+.vercel
+.env*
